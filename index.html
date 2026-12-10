@@ -298,6 +298,12 @@
     background: var(--border);
   }
 
+  .record-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  }
+  
   .record-grid{
     display:grid;
     grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -720,9 +726,33 @@
 
       <!-- ACTIVITIES -->
       <div class="record-section" data-section="activity">
-        <h3 class="section-title">Activities <span class="section-count">00</span></h3>
+        <h3 class="section-title">Activities <span class="section-count">01</span></h3>
         <div class="record-grid">
-          <div class="empty-state show">No records Available</div>
+
+          <article class="record-card">
+            <a class="record-link" href="files/activity1.pdf" target="_blank" rel="noopener">
+              <div class="record-thumb">
+                <img src="img/act1.png" alt="Activity 1 — Understanding Emerging Technologies: A Technology Analyst's Perspective on Innovation and Industrial Change (page 1 preview)">
+              </div>
+          <span class="stamp">Activity</span>
+            <h3>Activity 1 — Understanding Emerging Technologies: A Technology Analyst's Perspective on Innovation and Industrial Change</h3>
+              <p>Characteristics and Areas of Emerging Technologies, the Four Industrial Revolutions, and the Building Blocks of Industry 4.0</p>
+          <div class="record-meta">DCIT 26 · September 12, 2026</div>
+            </a>
+          </article>
+
+          <article class="record-card">
+            <a class="record-link" href="files/activity1.pdf" target="_blank" rel="noopener">
+              <div class="record-thumb">
+                <img src="img/act2.png" alt="Activity 2 — Assessing Technology Readiness: An Interview Guide for Manila Manufacturing Corporation (page 2 preview)">
+              </div>
+          <span class="stamp">Activity</span>
+            <h3>Activity 2 — Assessing Technology Readiness: An Interview Guide for Manila Manufacturing Corporation</h3>
+              <p>A 32-question interview guide with probing follow-ups for assessing Manila Manufacturing Corporation's readiness to adopt emerging technologies</p>
+          <div class="record-meta">DCIT 26 · September 12, 2026</div>
+            </a>
+          </article>
+
         </div>
       </div>
 
